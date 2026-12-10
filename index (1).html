@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elite Digital & Travel Services helps businesses grow with AI automation, digital marketing, creative design, and reliable travel assistance.">
+  <meta name="theme-color" content="#101827">
+  <link rel="icon" type="image/png" href="logo.png">
+  <title>Elite Digital & Travel Services | Digital Growth. Smarter Travel.</title>
+  <style>
+    :root {
+      --navy:#101827; --navy2:#17243a; --blue:#2563eb; --cyan:#38bdf8;
+      --gold:#d6ad63; --ink:#172033; --muted:#667085; --paper:#f7f8fb;
+      --white:#fff; --line:#e6eaf0; --shadow:0 18px 50px rgba(16,24,39,.10);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:#0b1220;color:#cbd5e1;font-size:12px;padding:9px 0}
+    .topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,234,240,.85)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.5px}
+    .logo{height:56px;width:auto;display:block}
+    .logo-footer{height:62px;background:#fff;border-radius:12px;padding:8px 14px}
+    .navlinks{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:650;color:#475467}
+    .navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 21px;font-size:14px;font-weight:750;border:1px solid transparent;transition:.2s;cursor:pointer}
+    .btn-primary{background:var(--blue);color:#fff;box-shadow:0 10px 24px rgba(37,99,235,.22)}
+    .btn-primary:hover{background:#174cc4;transform:translateY(-2px)}
+    .btn-outline{border-color:#cbd5e1;color:#fff}
+    .btn-outline:hover{background:#fff;color:var(--navy)}
+    .menu{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
+    .hero{background:radial-gradient(circle at 82% 18%,rgba(56,189,248,.22),transparent 25%),linear-gradient(125deg,#0b1424 0%,#14243c 58%,#173c72 100%);color:#fff;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(255,255,255,.10);border-radius:50%;right:-140px;bottom:-300px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding:92px 0 100px;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#b9d9ff;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}
+    .eyebrow:before{content:"";width:26px;height:2px;background:var(--gold)}
+    h1{font-size:clamp(42px,5.5vw,68px);line-height:1.06;letter-spacing:-2.8px;margin:22px 0}
+    h1 span{color:#78c9ff}
+    .hero p{font-size:17px;color:#c7d3e3;max-width:590px;margin:0 0 30px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-note{display:flex;align-items:center;gap:12px;margin-top:35px;color:#b9c7d8;font-size:12px}
+    .avatars{display:flex}
+    .avatars i{width:27px;height:27px;border-radius:50%;border:2px solid #152943;background:linear-gradient(135deg,#f6c98c,#b66e49);margin-left:-7px}
+    .avatars i:first-child{margin-left:0;background:linear-gradient(135deg,#8fd3ff,#3567b8)}
+    .avatars i:last-child{background:linear-gradient(135deg,#e8b4c8,#8c4f78)}
+    .hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.17);border-radius:26px;padding:26px;backdrop-filter:blur(12px);box-shadow:0 25px 70px rgba(0,0,0,.18);transform:rotate(1.5deg)}
+    .hero-card-head{display:flex;justify-content:space-between;align-items:center;color:#dce9f8;font-size:12px}
+    .live{color:#9ee6c0;display:flex;align-items:center;gap:7px}
+    .live:before{content:"";width:7px;height:7px;border-radius:50%;background:#55d69e}
+    .dashboard-title{font-size:23px;font-weight:800;margin:25px 0 5px}
+    .dashboard-sub{font-size:12px;color:#aebfd4}
+    .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+    .mini{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.1);padding:17px;border-radius:16px;min-height:112px}
+    .mini-icon{font-size:20px}
+    .mini strong{display:block;font-size:14px;margin-top:10px}
+    .mini small{color:#b7c7da;font-size:11px}
+    .trust{border-bottom:1px solid var(--line);padding:23px 0}
+    .trust-row{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .trust-label{font-size:11px;color:#98a2b3;text-transform:uppercase;letter-spacing:1.6px;font-weight:800}
+    .trust-item{font-size:13px;font-weight:800;color:#667085;display:flex;gap:9px;align-items:center}
+    .trust-item b{color:var(--blue);font-size:18px}
+    section{padding:88px 0}
+    .section-head{max-width:650px;margin-bottom:38px}
+    .kicker{font-size:11px;color:var(--blue);font-weight:850;letter-spacing:1.8px;text-transform:uppercase}
+    h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-1.5px;margin:12px 0 14px;color:var(--navy)}
+    .section-head p{color:var(--muted);font-size:16px;margin:0}
+    .services{background:var(--paper)}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{background:#fff;border:1px solid var(--line);border-radius:20px;padding:27px;transition:.25s;min-height:230px}
+    .service:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d8fa}
+    .service-icon{width:49px;height:49px;border-radius:15px;background:#edf4ff;color:var(--blue);display:grid;place-items:center;font-size:23px}
+    .service h3{font-size:18px;margin:19px 0 8px;color:var(--navy)}
+    .service p{font-size:14px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+    .about-visual{background:linear-gradient(145deg,#e8f1ff,#f5f8fc);border-radius:28px;padding:28px;min-height:370px;position:relative;overflow:hidden}
+    .about-visual:before{content:"";position:absolute;width:270px;height:270px;border-radius:50%;background:rgba(37,99,235,.10);right:-60px;top:-65px}
+    .about-panel{position:relative;background:#fff;border-radius:20px;padding:24px;box-shadow:var(--shadow);margin-top:75px;max-width:330px}
+    .about-panel .big{font-size:38px;font-weight:900;color:var(--blue);letter-spacing:-2px}
+    .about-panel p{font-size:13px;color:var(--muted);margin:0}
+    .checklist{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:25px 0 30px}
+    .check{font-size:13px;font-weight:700;color:#475467;display:flex;gap:9px;align-items:center}
+    .check b{color:#16a36a;font-size:17px}
+    .process{background:#101827;color:#fff}
+    .process h2{color:#fff}
+    .process .section-head p{color:#aebbd0}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .step{border:1px solid rgba(255,255,255,.13);border-radius:18px;padding:25px;background:rgba(255,255,255,.04)}
+    .step-no{font-size:12px;color:#79c9ff;font-weight:900;letter-spacing:1.5px}
+    .step h3{margin:12px 0 8px;font-size:18px}
+    .step p{margin:0;color:#b5c1d2;font-size:14px}
+    .cta{padding:76px 0;background:linear-gradient(115deg,#eaf3ff,#f7faff)}
+    .cta-box{background:linear-gradient(120deg,#1a3d72,#10213a);border-radius:27px;padding:45px;display:flex;align-items:center;justify-content:space-between;gap:30px;color:#fff;box-shadow:var(--shadow)}
+    .cta-box h2{color:#fff;margin:0 0 10px}
+    .cta-box p{color:#c4d2e5;margin:0}
+    footer{background:#0b1220;color:#d5deea;padding:55px 0 25px}
+    .footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:50px;padding-bottom:40px}
+    footer .brand{color:#fff}
+    footer p{color:#98a8bc;font-size:13px;max-width:360px}
+    footer h4{margin:4px 0 17px;color:#fff;font-size:13px}
+    .footlinks{display:grid;gap:10px;color:#aebbd0;font-size:13px}
+    .footlinks a:hover{color:#fff}
+    .copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;color:#8190a5;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:850px){.hero-grid,.about-grid{grid-template-columns:1fr;gap:38px}.hero-grid{padding:68px 0}.hero-card{max-width:560px}.service-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
+    @media(max-width:620px){.wrap{width:min(100% - 30px,1160px)}nav{height:68px}.logo{height:46px}.logo-footer{height:54px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:20px 25px 25px;box-shadow:0 16px 25px rgba(16,24,39,.1);flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.nav-cta{display:none}.menu{display:block}.hero-grid{padding:55px 0 65px}h1{letter-spacing:-1.8px}.hero p{font-size:15px}.hero-card{padding:20px}.service-grid,.steps{grid-template-columns:1fr}.service{min-height:auto}section{padding:66px 0}.checklist{grid-template-columns:1fr}.cta-box{padding:30px;align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr;gap:28px}.footer-grid>div:first-child{grid-column:auto}.topbar .wrap{justify-content:center}.trust-row{justify-content:center}.trust-label{width:100%;text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>Professional digital solutions & travel assistance</span><span>Serving individuals, entrepreneurs and growing businesses</span></div></div>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home" aria-label="Elite Digital and Travel Services home">
+        <img class="logo" src="logo.png" alt="Elite Digital & Travel Services">
+      </a>
+      <div class="navlinks" id="navlinks">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">How We Work</a><a href="#contact">Contact</a>
+      </div>
+      <a class="btn btn-primary nav-cta" href="https://wa.me/2348134773801" target="_blank" rel="noopener">WhatsApp us <span>↗</span></a>
+      <button class="menu" id="menu" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Your partner in digital growth</div>
+          <h1>Digital growth.<br><span>Smarter travel.</span><br>One trusted partner.</h1>
+          <p>We help individuals and businesses move forward with practical digital solutions, intelligent automation, creative design and dependable travel assistance.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/2348134773801" target="_blank" rel="noopener">Discuss your project <span>↗</span></a>
+            <a class="btn btn-outline" href="#services">Explore services</a>
+          </div>
+          <div class="hero-note"><span class="avatars"><i></i><i></i><i></i></span><span>Creative thinking. Practical solutions. Personal service.</span></div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-head"><span>ELITE / SERVICE OVERVIEW</span><span class="live">Ready to help</span></div>
+          <div class="dashboard-title">Make your next move count.</div>
+          <div class="dashboard-sub">A connected approach to business, creativity and travel.</div>
+          <div class="mini-grid">
+            <div class="mini"><div class="mini-icon">⚙️</div><strong>AI Automation</strong><small>Workflows that save time</small></div>
+            <div class="mini"><div class="mini-icon">✦</div><strong>Creative Design</strong><small>Brands that stand out</small></div>
+            <div class="mini"><div class="mini-icon">↗</div><strong>Digital Marketing</strong><small>Reach the right audience</small></div>
+            <div class="mini"><div class="mini-icon">✈</div><strong>Travel Support</strong><small>Plan with more confidence</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust"><div class="wrap trust-row"><span class="trust-label">A range of services. One point of contact.</span><span class="trust-item"><b>✦</b> Digital solutions</span><span class="trust-item"><b>⌘</b> Smart automation</span><span class="trust-item"><b>✈</b> Travel assistance</span></div></div>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">What we do</div><h2>Services designed to move you forward.</h2><p>From improving everyday business processes to presenting your brand professionally and planning your next trip, we bring useful services together in one place.</p></div>
+        <div class="service-grid">
+          <article class="service"><div class="service-icon">⚙</div><h3>AI Automation</h3><p>Streamline repetitive tasks, connect your digital tools and build smarter workflows that help your business respond and operate more efficiently.</p></article>
+          <article class="service"><div class="service-icon">✦</div><h3>Graphic Design & Branding</h3><p>Professional visual identity, promotional designs and brand materials that help your business communicate clearly and stand out.</p></article>
+          <article class="service"><div class="service-icon">▣</div><h3>AI Content & Video Creation</h3><p>Engaging AI-assisted visual content and video concepts for brands, campaigns, education and social media.</p></article>
+          <article class="service"><div class="service-icon">↗</div><h3>Digital Marketing</h3><p>Practical digital promotion and social media support to help you reach audiences, communicate your value and grow online.</p></article>
+          <article class="service"><div class="service-icon">⌘</div><h3>Web Design</h3><p>Clean, responsive web experiences that introduce your business, explain your services and make it easier for customers to contact you.</p></article>
+          <article class="service"><div class="service-icon">✈</div><h3>Travel & Visa Assistance</h3><p>Travel planning support, visa guidance and documentation assistance to help you understand requirements and prepare your journey.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-visual"><div class="about-panel"><div class="big">ELITE</div><p>Digital expertise meets practical support. We focus on solutions that make a real difference to your next step.</p></div></div>
+        <div>
+          <div class="kicker">About Elite</div><h2>Good ideas deserve the right tools and support.</h2>
+          <p style="color:#667085">Elite Digital & Travel Services is a service-focused brand bringing together digital creativity, technology and travel assistance. Our aim is simple: understand what you need, provide clear guidance and help you take the next step with confidence.</p>
+          <div class="checklist">
+            <div class="check"><b>✓</b> Clear communication</div><div class="check"><b>✓</b> Practical solutions</div>
+            <div class="check"><b>✓</b> Creative thinking</div><div class="check"><b>✓</b> Client-focused support</div>
+          </div>
+          <a class="btn btn-primary" href="mailto:danielagbata48@gmail.com">Tell us what you need ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker" style="color:#80caff">A simple process</div><h2>From your idea to the next step.</h2><p>Whether you need an automated workflow, a stronger brand presence or travel assistance, we keep the process straightforward.</p></div>
+        <div class="steps">
+          <div class="step"><div class="step-no">01 / DISCOVER</div><h3>Tell us your goal</h3><p>Share what you want to achieve, the challenge you're facing or the support you need.</p></div>
+          <div class="step"><div class="step-no">02 / PLAN</div><h3>Get a clear way forward</h3><p>We discuss suitable options, important details and the next practical steps.</p></div>
+          <div class="step"><div class="step-no">03 / DELIVER</div><h3>Move with confidence</h3><p>We work with you to deliver the agreed service and keep communication clear.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="wrap"><div class="cta-box"><div><div class="kicker" style="color:#91caff">Let's work together</div><h2>Ready to make your next move?</h2><p>Tell us about your business, project or travel plans.</p></div><a class="btn btn-primary" style="background:#fff;color:#174a9e" href="https://wa.me/2348134773801" target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a class="brand" href="#home"><img class="logo logo-footer" src="logo.png" alt="Elite Digital & Travel Services"></a><p style="margin-top:16px">Digital solutions, creative services and travel assistance to help you move forward with confidence.</p></div>
+        <div><h4>Explore</h4><div class="footlinks"><a href="#services">Our services</a><a href="#about">About us</a><a href="#process">How we work</a></div></div>
+        <div><h4>Contact</h4><div class="footlinks"><a href="mailto:danielagbata48@gmail.com">danielagbata48@gmail.com</a><a href="https://wa.me/2348134773801" target="_blank" rel="noopener">WhatsApp: +234 813 477 3801</a></div></div>
+      </div>
+      <div class="copyright"><span>© <span id="year"></span> Elite Digital & Travel Services. All rights reserved.</span><span>Built for better digital and travel experiences.</span></div>
+    </div>
+  </footer>
+  <script>
+    const menu = document.getElementById('menu');
+    const links = document.getElementById('navlinks');
+    menu.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
